@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All about F1</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url("542229676_17865321957451812_1754708151018233062_n.webp");
+            background-size: cover;
+            background-position: center;
+            background-color: rgba(0,0,0,0.6);
+            background-blend-mode: darken;
+            color: rgb(238, 231, 215);
+            font-family: 'Times New Roman', Times, serif;
+            background-attachment: fixed;
+            animation: background-move 20s infinite alternate linear;
+        }
+
+        @keyframes background-move {
+            from { background-position: 50% 50%; }
+            to { background-position: 60% 50%; }
+        }
+
+        .hero {
+            text-align: center;
+            animation: fade 2s ease-out;
+            padding-top: 5vh;
+        }
+        .about {
+            text-align: center;
+            margin: 80px auto;
+            width: 35%;
+            animation: fade 1s ease-out;
+            animation-delay: 1.2s;
+            animation-fill-mode: backwards;
+        }
+
+        .Site-Title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(40px, 8vw, 80px); 
+            font-weight: bold;
+            color: rgb(238, 231, 215);
+            text-shadow: 0px 0px 25px rgba(237, 237, 237, 0.4);
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .subhead {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            font-weight: 300;
+            color: rgb(238, 231, 215);
+            margin-top: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+  
+
+        html{
+            scroll-behavior: smooth;
+        }
+ 
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 class="Site-Title">CIRCUITS</h1>
+    <p class="subhead">"tbd"
+    </p>
+</div>
+
+<div class="button">
+    <a href="main.html">
+    <button class="About">About</button>
+    </a>
+    <a href="gallery.html">
+    <button class="gallery">Gallery</button>
+    </a>
+    <a href="team.html">
+    <button class="team">Teams</button>
+    </a>
+    <a href="driver.html">
+    <button class="driver">Drivers</button>
+    </a>
+    <a href="circuit.html">
+    <button class="circuit">Circuits</button>
+    </a>
+    <a href="history.html">
+    <button class="hist">History</button>
+    </a>
+</div>
+
+<div class="teams">
+    
+</div>
+
+<style>
+    button{
+        background-color: rgb(238, 231, 215) ;
+        color: black;
+        border: none;
+        border-radius: 3px;
+        height: 36px;
+        width: 80px;
+        cursor: pointer;
+        font-family: 'Orbitron', sans-serif;
+        transition: transform 0.25s ease;
+        
+    }
+    .button{
+        display: flex;
+        justify-content: center;
+        gap: 90px;
+        margin-top: 40px;
+        animation: fade 1s ease-out;
+        animation-delay: 1s;
+        animation-fill-mode: backwards;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        padding: 14px;
+    }
+    .button a {
+        display: inline-block;
+        animation: pulse 4s infinite ease-in-out;
+    }
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+    .About:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .gallery:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .team:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .driver:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .circuit:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .hist:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+
+    footer {
+        text-align: center;
+        padding: 50px 0;
+        margin-top: 50px;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        font-family: 'Orbitron', sans-serif;
+    }
+    .footer-text {
+        font-size: 12px;
+        opacity: 0.6;
+        letter-spacing: 2px;
+    }
+</style>
+
+<footer>
+    <p class="footer-text">&copy; 2026 INSIDE THE WORLD OF F1 | ENGINEERED FOR SPEED</p>
+</footer>
+</body>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.google.com/specimen/Bebas+Neue" rel="stylesheet">
+</html>

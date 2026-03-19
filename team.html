@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All about F1</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url("542229676_17865321957451812_1754708151018233062_n.webp");
+            background-size: cover;
+            background-position: center;
+            background-color: rgba(0,0,0,0.6);
+            background-blend-mode: darken;
+            color: rgb(238, 231, 215);
+            font-family: 'Times New Roman', Times, serif;
+            background-attachment: fixed;
+            animation: background-move 20s infinite alternate linear;
+        }
+
+        @keyframes background-move {
+            from { background-position: 50% 50%; }
+            to { background-position: 60% 50%; }
+        }
+
+        .hero {
+            text-align: center;
+            animation: fade 2s ease-out;
+            padding-top: 5vh;
+        }
+        .about {
+            text-align: center;
+            margin: 80px auto;
+            width: 35%;
+            animation: fade 1s ease-out;
+            animation-delay: 1.2s;
+            animation-fill-mode: backwards;
+        }
+
+        .Site-Title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(40px, 8vw, 80px); 
+            font-weight: bold;
+            color: rgb(238, 231, 215);
+            text-shadow: 0px 0px 25px rgba(237, 237, 237, 0.4);
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .subhead {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            font-weight: 300;
+            color: rgb(238, 231, 215);
+            margin-top: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+  
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        .team{
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin: 80px auto;
+            width: 80%;
+            animation-name: slideRight;
+            animation-duration: 1s;
+            animation-delay: 1.4s;
+            animation-fill-mode: backwards;
+        }
+        .team.right{
+            text-align: right;
+            animation-name: slideLeft;
+            animation-duration: 1s;
+            animation-delay: 1.7s;
+            animation-fill-mode: backwards;
+        }
+        .team div{
+            max-width: 700px;
+        }
+
+        .team.right{
+            flex-direction: row-reverse;
+        }
+        .logo{
+            transition: transform 0.25s ease;
+            
+            border-top-left-radius: 35%;
+            border-bottom-right-radius: 35%;
+            height: 200px;
+            width: 200px;  
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px;
+            backdrop-filter: blur(5px);
+            
+        }
+        .logo:hover{
+            transform: scale(1.05);
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(216, 13, 13, 0.5);
+        }
+        @keyframes slideRight {
+            from { opacity: 0; transform: translateX(-100px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideLeft {
+            from { opacity: 0; transform: translateX(100px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h3{
+            letter-spacing: 0.5px;
+            text-align:center;
+            font-size: 15px;
+            font-weight: 2px;
+            background: rgba(180, 125, 125, 0.05);
+            padding: 10px;
+            backdrop-filter: blur(5px);
+        } 
+
+        .team p{
+            letter-spacing: 1px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: 68;
+            color:rgb(235, 215, 69);
+        }
+
+        .team.right p{
+            text-align: center;
+        }
+
+        p, h3 {
+            font-family: 'Orbitron', sans-serif;
+        }
+    
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 class="Site-Title">F1 TEAMS</h1>
+    <p class="subhead">"POWER BEHIND THE WHEELS"
+    </p>
+</div>
+
+<div class="button">
+    <a href="main.html">
+    <button class="About">About</button>
+    </a>
+    <a href="gallery.html">
+    <button class="gallery">Gallery</button>
+    </a>
+    <a href="team.html">
+    <button class="teams">Teams</button>
+    </a>
+    <a href="driver.html">
+    <button class="driver">Drivers</button>
+    </a>
+    <a href="circuit.html">
+    <button class="circuit">Circuits</button>
+    </a>
+    <a href="history.html">
+    <button class="hist">History</button>
+    </a>
+</div>
+
+<div class="team">
+    <a href="https://www.redbullracing.com/int-en" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160758.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 2005<br>
+            Wins: 110+<br>
+            Iconic Car: Red Bull RB19
+        </p>
+        <h3>Red Bull Racing is known for its aggressive strategy and aerodynamic excellence. The team rose to dominance in the 2010s and again in the 2020s, with Max Verstappen leading a new era of success. Their cars are famous for innovation and speed.</h3>
+    </div>
+</div>
+
+<div class="team right">
+    <a href="https://www.mercedesamgf1.com/" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160811.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 2010<br>
+            Wins: 120+<br>
+            Iconic Car: Mercedes W11
+        </p>
+        <h3>Mercedes dominated the hybrid era (2014–2020) like no other team. With unmatched engineering and consistency, they secured multiple championships with drivers like Lewis Hamilton. The W11 is often considered one of the fastest cars ever built in Formula 1.</h3>
+    </div>
+</div>
+
+<div class="team">
+    <a href="https://www.ferrari.com/en-EN/formula1" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160829.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 1950<br>
+            Wins: 240+<br>
+            Iconic Car: Ferrari F2004
+        </p>
+        <h3>Ferrari is the oldest and most legendary team in Formula 1. Known for its iconic red cars and passionate fanbase (Tifosi), Ferrari has been a symbol of speed and heritage since the beginning of the sport. The team has produced multiple world champions and remains one of the most successful and prestigious names in motorsport history.</h3>
+    </div>
+</div>
+
+<div class="team right">
+    <a href="https://www.mclaren.com/racing/formula-1/" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160817.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 1966<br>
+            Wins: 180+<br>
+            Iconic Car: McLaren MP4/4
+        </p>
+        <h3>McLaren is one of the most historic teams in Formula 1. Known for legendary drivers like Ayrton Senna and Alain Prost, the team has a rich legacy of success. After a difficult period, McLaren is now rebuilding and returning to competitiveness.</h3>
+    </div>
+</div>
+
+<div class="team">
+    <a href="https://www.williamsf1.com/?srsltid=AfmBOooLPPieuRlfvl4QLGOtNV4OzBbF3KsZUq6AOC2ITpX6HlVR_p_0" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160804.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 1977<br>
+            Wins: 110+<br>
+            Iconic Car: Williams FW14B
+        </p>
+        <h3>Williams was once a dominant force in F1, especially in the 1980s and 90s. Known for technical innovation, the team produced championship-winning cars and drivers. Although they’ve struggled in recent years, their legacy remains strong.</h3>
+    </div>
+</div>
+
+<div class="team right">
+    <a href="https://www.astonmartinf1.com/en-GB" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160834.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 2021<br>
+            Wins: 0<br>
+            Iconic Car: AMR23
+        </p>
+        <h3>Aston Martin is a relatively new name in modern F1 but backed by strong investment and ambition. The team has quickly become competitive and aims to fight for championships in the near future.</h3>
+    </div>
+</div>
+
+<div class="team">
+    <a href="https://www.alpinef1.com/" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160848.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 2021<br>
+            Wins: 1<br>
+            Iconic Car: A521
+        </p>
+        <h3>Alpine, formerly Renault, carries a strong engineering legacy. The team has experienced ups and downs but continues to be a solid midfield contender with occasional standout performances.</h3>
+    </div>
+</div>
+
+<div class="team right">
+    <a href="https://www.haasf1team.com/" target="_ " title="Click for more">
+    <img src="Screenshot 2026-03-18 160823.png" class="logo">
+    </a>
+    <div>
+        <p>Joined: 2016<br>
+            Wins: 0<br>
+            Iconic Car: VF-23
+        </p>
+        <h3>Haas is the first American team in modern Formula 1. Known for its unique business model and partnerships, Haas has had mixed results but continues to compete with determination.</h3>
+    </div>
+</div>
+
+
+<style>
+    button{
+        background-color: rgb(238, 231, 215) ;
+        color: black;
+        border: none;
+        border-radius: 3px;
+        height: 36px;
+        width: 80px;
+        cursor: pointer;
+        font-family: 'Orbitron', sans-serif;
+        transition: transform 0.25s ease;
+    }
+    .button{
+        display: flex;
+        justify-content: center;
+        gap: 90px;
+        margin-top: 40px;
+        animation: fade 1s ease-out;
+        animation-delay: 1s;
+        animation-fill-mode: backwards;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        padding: 14px;
+    }
+    .button a {
+        display: inline-block;
+        animation: pulse 4s infinite ease-in-out;
+    }
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+    .About:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+        
+    }
+    .gallery:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .teams:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .driver:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .circuit:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .hist:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+
+    footer {
+        text-align: center;
+        padding: 50px 0;
+        margin-top: 50px;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        font-family: 'Orbitron', sans-serif;
+    }
+    .footer-text {
+        font-size: 12px;
+        opacity: 0.6;
+        letter-spacing: 2px;
+    }
+    
+</style>
+
+<footer>
+    <p class="footer-text">&copy; 2026 INSIDE THE WORLD OF F1 | ENGINEERED FOR SPEED</p>
+</footer>
+</body>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.google.com/specimen/Bebas+Neue" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Rajdhani:wght@400;500&display=swap" rel="stylesheet">
+</html>

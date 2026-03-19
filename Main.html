@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All about F1</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-image: url("542229676_17865321957451812_1754708151018233062_n.webp");
+            background-size: cover;
+            background-position: center;
+            background-color: rgba(0,0,0,0.6);
+            background-blend-mode: darken;
+            color: rgb(238, 231, 215);
+            font-family:  'Orbitron', sans-serif;
+            background-attachment: fixed;
+            animation: background-move 20s infinite alternate linear;
+        }
+
+        @keyframes background-move {
+            from { background-position: 50% 50%; }
+            to { background-position: 60% 50%; }
+        }
+
+        .hero {
+            text-align: center;
+            animation: fade 2s ease-out;
+            padding-top: 5vh;
+        }
+        .about {
+            text-align: center;
+            margin: 80px auto;
+            width: 45%;
+            animation: fade 1s ease-out;
+            animation-delay: 1.2s;
+            animation-fill-mode: backwards;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px;
+            backdrop-filter: blur(5px);
+            border-radius: 10%;
+        }
+        .What {
+            font-size: 30px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        
+        ul {
+        padding: 0;
+        line-height: 1.6;
+        list-style: none; 
+        }
+
+        .Site-Title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(40px, 8vw, 80px); 
+            font-weight: bold;
+            color: rgb(238, 231, 215);
+            text-shadow: 0px 0px 25px rgba(237, 237, 237, 0.4);
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .subhead {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            font-weight: 300;
+            color: rgb(238, 231, 215);
+            margin-top: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+        .about-img{
+            
+            width: 50%;
+            margin-top: 20px;
+            margin-left:4px;
+            border-radius: 8px;
+            transition: 0.3s;
+            opacity: 0.7;
+        }
+        .about-img:hover{
+            opacity: 1;
+            transform: scale(1.02);
+            cursor: pointer;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        ol{
+            list-style: none;
+            padding: 0;
+        }
+
+        summary{
+            font-size: 18px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        summary:hover{
+            transform: scale(1.02);
+            cursor: pointer;
+            color: #c1b162;
+            text-shadow: 0 0 10px rgba(255, 24, 1, 0.5);
+        }
+
+        details[open] summary {
+            color: #fbff01;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        details p{
+            font-size:14px;
+            margin-top:8px;
+            animation: slideDown 0.4s ease-out;
+            letter-spacing: 2px;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 class="Site-Title">Inside the World of F1</h1>
+    <p class="subhead">"The race is won by the driver who makes the fewest mistakes"   
+            -Michael Schumacher
+    </p>
+</div>
+
+<div class="button">
+    <a href="main.html">
+    <button class="About">About</button>
+    </a>
+    <a href="gallery.html">
+    <button class="gallery">Gallery</button>
+    </a>
+    <a href="team.html">
+    <button class="team">Teams</button>
+    </a>
+    <a href="driver.html">
+    <button class="driver">Drivers</button>
+    </a>
+    <a href="circuit.html">
+    <button class="circuit">Circuits</button>
+    </a>
+    <a href="history.html">
+    <button class="hist">History</button>
+    </a>
+</div>
+
+<div class="about">
+    <h1 class="What">What is Formula 1?</h1>
+
+    <ul>Formula 1 (F1) is the highest class of international racing for open-wheel, single-seater formula racing cars. It is sanctioned by the Fédération Internationale de l'Automobile (FIA) and has been the premier form of racing around the world since its inaugural season in 1950.</ul>
+    <img src="Arquiva_WP.jpg" title="Arquiva satellite picture" class="about-img">
+    <br>
+    <br>
+    <br>
+
+    <h1 class="What">What makes Formula 1<br>
+                    special?</h1>
+
+    <ol>
+
+        <details>
+            <summary>Cutting-Edge Technology</summary>
+            <p>Formula 1 cars use some of the most advanced technology in motorsport, including hybrid power units, complex aerodynamics, and advanced data systems that influence modern automotive engineering.</p>
+        </details>
+
+        <details>
+            <summary>Extreme Engineering Precision</summary>
+            <p>Every component of an F1 car is designed with incredible precision using wind tunnels, simulations, and computational fluid dynamics to maximize performance.</p>
+        </details>
+
+        <details>
+            <summary>Human Skill at the Limit</summary>
+            <p>Drivers operate under intense G-forces while making split-second decisions at speeds exceeding 300 km/h, demanding elite physical and mental ability.</p>
+        </details>
+
+        <details>
+            <summary>Global Championship</summary>
+            <p>Formula 1 races take place across multiple continents, bringing together fans, teams, and cultures from around the world.</p>
+        </details>
+
+        <details>
+            <summary>Elite Competition</summary>
+            <p>Only the best drivers and engineers compete in Formula 1, making it the highest level of single-seater motorsport.</p>
+        </details>
+
+    </ol>
+
+</div>
+<style>
+    button{
+        background-color: rgb(238, 231, 215) ;
+        color: black;
+        border: none;
+        border-radius: 3px;
+        height: 36px;
+        width: 80px;
+        cursor: pointer;
+        font-family: 'Orbitron', sans-serif;
+        transition: transform 0.25s ease;
+    }
+    .button{
+        display: flex;
+        justify-content: center;
+        gap: 90px;
+        margin-top: 40px;
+        animation: fade 1s ease-out;
+        animation-delay: 1s;
+        animation-fill-mode: backwards;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        padding: 14px;
+    }
+    .button a {
+        display: inline-block;
+        animation: pulse 4s infinite ease-in-out;
+    }
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+    .About:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+        
+    }
+    .gallery:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .team:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .driver:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .circuit:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .hist:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+
+    footer {
+        text-align: center;
+        padding: 50px 0;
+        margin-top: 50px;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        font-family: 'Orbitron', sans-serif;
+    }
+    .footer-text {
+        font-size: 12px;
+        opacity: 0.6;
+        letter-spacing: 2px;
+    }
+</style>
+
+<footer>
+    <p class="footer-text">&copy; 2026 INSIDE THE WORLD OF F1 | ENGINEERED FOR SPEED</p>
+</footer>
+</body>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.google.com/specimen/Bebas+Neue" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Rajdhani:wght@400;500&display=swap" rel="stylesheet">
+</html>

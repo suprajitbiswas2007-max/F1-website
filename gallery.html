@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All about F1</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background-image: url("542229676_17865321957451812_1754708151018233062_n.webp");
+            background-size: cover;
+            background-position: center;
+            background-color: rgba(0,0,0,0.6);
+            background-blend-mode: darken;
+            color: rgb(238, 231, 215);
+            font-family: 'Times New Roman', Times, serif;
+            background-attachment: fixed;
+        }
+
+        .hero {
+            text-align: center;
+            animation: fade 2s ease-out;
+            padding-top: 5vh;
+        }
+
+        .What {
+            font-size: 32px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+    
+
+        .Site-Title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(40px, 8vw, 80px); 
+            font-weight: bold;
+            color: rgb(238, 231, 215);
+            text-shadow: 0px 0px 25px rgba(237, 237, 237, 0.4);
+            margin: 0;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .subhead {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            font-weight: 300;
+            color: rgb(238, 231, 215);
+            margin-top: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+        
+    
+        html{
+            scroll-behavior: smooth;
+        }
+
+    
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 class="Site-Title">gallery</h1>
+    <p class="subhead">“Every frame tells a racing story.”
+    </p>
+</div>
+
+
+<style>
+    button{
+        background-color: rgb(238, 231, 215) ;
+        color: black;
+        border: none;
+        border-radius: 3px;
+        height: 36px;
+        width: 80px;
+        cursor: pointer;
+        font-family: 'Orbitron', sans-serif;
+        transition: transform 0.25s ease;
+    }
+    .button{
+        display: flex;
+        justify-content: center;
+        gap: 90px;
+        margin-top: 40px;
+        animation: fade 1s ease-out;
+        animation-delay: 1s;
+        animation-fill-mode: backwards;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        padding: 14px;
+    }
+    .About:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .gallery:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .team:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .driver:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .circuit:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+    .hist:hover{
+        transform: scale(1.12);
+        background-color: #d7d969;
+    }
+</style>
+<div class="button">
+    <a href="main.html">
+    <button class="About">About</button>
+    </a>
+    <a href="gallery.html">
+    <button class="gallery">Gallery</button>
+    </a>
+    <a href="team.html">
+    <button class="team">Teams</button>
+    </a>
+    <a href="driver.html">
+    <button class="driver">Drivers</button>
+    </a>
+    <a href="circuit.html">
+    <button class="circuit">Circuits</button>
+    </a>
+    <a href="history.html">
+    <button class="hist">History</button>
+    </a>
+
+<style>
+    .picture-grid {
+        display: flex;
+        justify-content: center;
+        gap: 40px; 
+        margin-top: 20px;
+        flex-wrap: wrap;
+        animation: fade 1s ease-out;
+        animation-delay: 1.2s;
+        animation-fill-mode: backwards;
+        
+    }
+    .image{
+        height: 200px;
+        width: 330px;
+        border-radius: 20px;
+        transition: transform 0.25s ease ;
+        box-shadow: 0 0 20px rgba(185, 189, 168, 0.4);
+    }
+
+    .image:hover{
+        cursor: pointer;
+        transform: scale(1.02) rotate(-1deg); 
+    }
+
+    .photo-card {
+        width: 330px; 
+        text-align: center;
+    }
+    .caption {
+        margin-top: 15px;
+        font-family: 'Orbitron', sans-serif;
+        font-size: 14px;
+        letter-spacing: 1px;
+        color: rgb(238, 231, 215);
+        opacity: 0.9;
+    }
+    .picturetitle{
+        text-align:center;
+        margin-top:40px;
+        font-family:'Orbitron', sans-serif;
+        letter-spacing:2px;
+        animation: fade 1s ease-out;
+        animation-delay: 1.2s;
+        animation-fill-mode: backwards;
+    }
+    h1, h4 {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    }
+
+</style>
+</div>
+
+<div class="picturetitle">
+    <h1>Race moments</h1>
+</div>
+<div class="picture-grid">
+    <div class="photo-card">
+        <img src="gettyimages-2173713629-612x612.jpg" class="image">
+        <h4 class="caption">Singapore Grand Prix 2024</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="2a065813-3e8b-43ad-b57e-d75698dbc705.jpg" class="image">
+        <h4 class="caption">Qatar Grand Prix 2025</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="2f756448-0aed-496b-8988-f7e4bab574e4.jpg" class="image">
+        <h4 class="caption">Chinese Grand Prix 2026</h4>
+    </div>
+</div>
+
+
+<div class="picturetitle">
+    <h1>Iconic Tracks</h1>
+</div>
+<div class="picture-grid">
+    <div class="photo-card">
+        <img src="istockphoto-1008453658-612x612.jpg" class="image">
+        <h4 class="caption">Autodromo Nazionale Monza</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="gettyimages-2161610305-640x640.jpg" class="image">
+        <h4 class="caption">Silverstone Circuit</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="wp3067775-monaco-grand-prix-wallpapers.jpg" class="image">
+        <h4 class="caption">Monaco Grand Prix</h4>
+    </div>
+</div>
+
+
+<div class="picturetitle">
+    <h1>Icons of speed</h1>
+</div>
+<div class="picture-grid">
+    <div class="photo-card">
+        <img src="f9ee2f57146355240e35a96234975de3.jpg" class="image">
+        <h4 class="caption">Lotus 49</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="220-000_1024x768.jpg" class="image">
+        <h4 class="caption">Ferrari F2002</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="wp14514723.jpg" class="image">
+        <h4 class="caption">Redbull RB18</h4>
+    </div>
+</div>
+
+
+<div class="picturetitle">
+    <h1>Podiums and celebrations</h1>
+</div>
+<div class="picture-grid">
+    <div class="photo-card">
+        <img src="gettyimages-2169747288-612x612.jpg" class="image">
+        <h4 class="caption">F1 Italian Grand Prix Celebration</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="gettyimages-2179846835-612x612.jpg" class="image">
+        <h4 class="caption">Charles Leclerc US Grand Prix</h4>
+    </div>
+
+    <div class="photo-card">
+        <img src="gettyimages-2161020126-612x612.jpg" class="image">
+        <h4 class="caption">Lewis Hamilton British Grand Prix</h4>
+    </div>
+</div>
+<style>
+    footer {
+        text-align: center;
+        padding: 50px 0;
+        margin-top: 50px;
+        background: rgba(0, 0, 0, 0.4);
+        border-top: 1px solid rgba(238, 231, 215, 0.1);
+        font-family: 'Orbitron', sans-serif;
+    }
+    .footer-text {
+        font-size: 12px;
+        opacity: 0.6;
+        letter-spacing: 2px;
+    }
+</style>
+
+<footer>
+    <p class="footer-text">&copy; 2026 INSIDE THE WORLD OF F1 | ENGINEERED FOR SPEED</p>
+</footer>
+
+
+</body>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.google.com/specimen/Bebas+Neue" rel="stylesheet">
+</html>
